@@ -10,18 +10,11 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTINF:-1 tvg-id="401" tvg-logo="https://iili.io/Ju79f8g.png" group-title="HBO Group",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=onxFl0YZ_MFfsV-ZsAVCh9vb77oI7EF1SoN0WTbyYd-BtEdhsEoLI1ufbAdQXHQ_CV2090zolkxKLtjr21ORuMF07KLlDw_hh4rlA_99N4D6ZnYyKwD_exscyQ0SigEWB65J31KSJvfV7iPAgYs3HnQt0qB2q-odaseTYcioeOMS7hnYJiv06MspS0lYuXORmP1qdv4tOy8x3SQ10wrm0pHjKoDLEmQ4hg" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
 
-#EXTINF:-1 tvg-id="405" tvg-logo="https://iili.io/Ju79znp.png" group-title="HBO Group",Cinemax
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2luZW1heA/manifest.mpd
-
-#EXTINF:-1 tvg-id="402" tvg-logo="https://iili.io/Ju79nwv.png" group-title="HBO Group",HBO Hits
-https://astatv.karaa.web.id/api/s/179.m3u8
-
-#EXTINF:-1 tvg-id="403" tvg-logo="https://iili.io/Ju79otR.png" group-title="HBO Group",HBO Family
+#EXTINF:-1 tvg-id="HBOFamily.id" tvg-name="HBO Family" group-title="HBO Group",HBO Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://45.171.64.30:6060/play/a00k
 
