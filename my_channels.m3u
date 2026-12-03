@@ -10,11 +10,17 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=onxFl0YZ_MFfsV-ZsAVCh9vb77oI7EF1SoN0WTbyYd-BtEdhsEoLI1ufbAdQXHQ_CV2090zolkxKLtjr21ORuMF07KLlDw_hh4rlA_99N4D6ZnYyKwD_exscyQ0SigEWB65J31KSJvfV7iPAgYs3HnQt0qB2q-odaseTYcioeOMS7hnYJiv06MspS0lYuXORmP1qdv4tOy8x3SQ10wrm0pHjKoDLEmQ4hg" group-title="Indonesia Channels",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=i3IX0MJOJP2CbNC9vX_V6H-a9p-FVCdvF4oa5AAavK2EHzlDJwdEDbsaeKWaIVvR04dQXr8qo-dRs5vOo20lwBVZauRNX7QZUlc4CZlaCRZ2hwShzxkAxF3XDZRdKajvZQMnaL11Y5N5-p8eqIjC6AuDoYTuUL8d-drMKAXSezHQ9BLwnbTFQLDnOO9HAG93WHNyLFQogS39kEe6qSoBb9-stWpLrOuI9A" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="HBOFamily.id" tvg-name="HBO Family" group-title="HBO Group",HBO Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://45.171.64.30:6060/play/a00k
+
+#EXTINF:-1 tvg-id="1157" tvg-name="Discovery Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=9aUGFWyk0r3lR6lIYUM-YzZsDHdv-WkENDx2dG0i6cuyUm8Z-WH98rGG5YaRWrsOU328nNKLXbQU-kC-9-xu2w5qGVw0slTGzna64cYTFByr8KOFA06X-8fdkW4eEODnWWNX_OF9kivHWZ9QqhiaZInqxGyLWyqF_Y960Iudv2i_GFMqpgOLU-qOyCuS0juuflQ1h8Sgk0r7NMn02JVbKbFqkmMgzxPxpw" group-title="Indonesia Channels",Discovery Channel
+https://astatv.karaa.web.id/api/s/1157.m3u8
+
+#EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" group-title="Entertainment" tvg-logo="https://images.indihometv.com/assets/88_WARNER_2025_03_17_15_11_51.png",Warner TV
+http://aflaxtv.xyz:8080/F33848/cbd9779b/157594
 
