@@ -10,7 +10,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=1UkIwVikgdfCv9zuTvvwdM_ObORNbne0Mxlcx44gu7tAy75X9sxSGDN9K_GgNYFzWBD8nZaWS_Ir2llD-SxGFRfTQbD5j7UdDHQun-0Foil0PUv4AKKW7_MJi0JCoFlNKrnazFDeojFH_Vgf2qinJ1Em6w_ttQfDp00PzsLy-uczW6WZWyHuQNHiXRyiyKZ3w5huRKGqLrUXffbl-YvpG0bkXQd9DwqgVE1MJ4mT46E" group-title="Indonesia Channels",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=rO5cqpL5RcxDW3lHRoHswKQnlYumJqWc4rgq_njWSm_R5DttzB3ha4oZgGFaQByMRsg0RgE6p18wMAjVs63pDyA52gssRMFMSmm_n2N5cPYoQ33Y3xVDmkBHhMPXl_JDDknGvKHyfGIJ2woeMNWt-lCHDsP6jNOotDvE-R_0WSwGDxAdg6rqNs_hmhWjerqb152Adkj9Bcsgw_489dy9t9EOzL-BOtUyO7XuoYPbBlM" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
 
@@ -18,9 +18,6 @@ http://125.227.210.55:1003/VideoInput/play.ts
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://45.171.64.30:6060/play/a00k
 
-#EXTINF:-1 tvg-id="1157" tvg-name="Discovery Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=RT4AtcPA0FX3tRN38HFtyN6ZxwuOZXQOY9KbpO96qcsqFvHj3jQNo68Ybm3Y2p9K7qEKS7DhnOnz44E9r1faHZE4wJ1Bwl-4RCEzwignKghRoXdqqeZ_IUgRRiOzENvIcb3iNTpDu-7oqQeCN1qvi8BvLqF6S6SQMluKOzuPUHSi5HQwmsxCqAMnkztMGqlRJmWOD8g8ndxA3G3nCKI4beZkQIX0lxZtAe74A4cYEu0" group-title="Indonesia Channels",Discovery Channel
+#EXTINF:-1 tvg-id="1157" tvg-name="Discovery Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=dr8F-9rbRDKe08FDZw2my_WiPx0DI_DCXe_t6X-BegBEUXU_BJzbSyAStM5LVrqKn5b6pY2V7Dy5xxd2zpmG_zuUU3nsOngv6Hc6gMw-mIvnMtb0Mz8sMY9q-yy9e3WuO7Yog9NpgrgT-nulHnGDX_U9g8E-cTJs60-Gg8LcEoI52TgAgxeUxK0G1dqVc8j3dLdu5O4WZLzQ2kJvhYdfkVLW4kut2V8d7KWa7XBqzSA" group-title="Indonesia Channels",Discovery Channel
 https://astatv.karaa.web.id/api/s/1157.m3u8
-
-#EXTINF:-1 tvg-id="WarnerTVAsia.us@SD" group-title="Entertainment" tvg-logo="https://images.indihometv.com/assets/88_WARNER_2025_03_17_15_11_51.png",Warner TV
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157594
 
