@@ -10,7 +10,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=F7kmUYX5CEJYu2SuLsYynN2yW4Y-sdLO1eqGA1_77_on5trH37qwH2cjUL64Pywic1SFclNj8t_dmdtDQ3r-YvxyRba57QOHsn4XWDxIYP_RZ_MIhDgyJeRxK7qBS07Mr44rpFl9tK39Moo06F7OkIgjSMwQh3oYr-vzk0b6X1Ghph6xghA9KjgyMTu3RKJTbxQQBliQSMYYz9d7EQQph7HIy66He59k05sBxdWJhOU" group-title="Indonesia Channels",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=JJbnxj6c4c_nf2jv2GaI8_6Cquj6L8JhL1D-3b3dTtsALNbMPUijidt4BbkrYiFDc3bmcR_0L2k0bVQkhtJpFEYlfCwzH12w9s9lQgpHWhgocSXs7xEbZqMLnW_NDvgR2MTLTOA1DhadXw_7b8io6NQsxBQFC_6ld9SZiaK9M0lytiLsqVPcrM4Ri-OzlGFDaUUwejPTl38fOGtlMb7JZhm2Nd3bRfAT1i-MBawfctU" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
 
