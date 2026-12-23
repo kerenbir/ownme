@@ -10,10 +10,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
 https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
-#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://astatv.karaa.web.id/api/lg?t=O0FLlpm1Hu07FClDfx4EtsXjAeH3hY4dWFf_bokSJiCEI0ubcOEhYEbllu3RTDFqDfxHRZ44p9blzlUc3PRHOY8A2K-ntJT7ZC5O4O7q3b822DUYGbZWstoRgDkSG7_XTE78d0zhnGuT7rRRgrfUbnsFP1O3WzvZ3SWCInii8YiS7spIGhrElVqChjGvT75xTv9kb9_G9ntKK37vdL-Re4LTUTAy-dBcu-EY9ZTLN8s" group-title="Indonesia Channels",HBO
+#EXTINF:-1 tvg-id="956" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/movietrailersxxi-pixel/newalpha/main/dt/uploads/gambar_c876a5f54885b82780feda70484d2759aa91ed53.png" group-title="Indonesia Channels",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://125.227.210.55:1003/VideoInput/play.ts
-
-#EXTINF:-1 tvg-id="auto.discovery.channel" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/discovery-channel-east-us.png" group-title="Japan",Discovery Channel
-https://astatv.karaa.web.id/api/s/1157.m3u8
 
